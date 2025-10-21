@@ -2,7 +2,7 @@
 if not "%1" == "max" start /MAX cmd /c %0 max & exit/b
 cls
 @echo off
-::Vlextweaks free tweaking utility v1.0 | Made and distributed by VLEXTWEAKS, S.R.O. ® 2025
+::Vlextweaks free tweaking utility v1.0 
 
 
 :: Enabling ANSI Escape Sequences
@@ -212,7 +212,7 @@ goto download
 if not exist "C:\vlextweaks\Nvidia_Porfile_Inspector_2.4.0.19.exe" (
 goto download
 )
-if not exist "C:\vlextweaks\vlextweaks_Wallpaper_2.0.png" (
+if not exist 
 goto download
 ) 
 
@@ -9318,4 +9318,5 @@ echo.
 
 pause > nul
 cls
+
 goto nmenu
